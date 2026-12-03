@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "fileName": "knowledge-products.html",
+  "currentVersionId": "372c4e70-8da0-4a3e-8e25-2ac2946ad247",
+  "entries": [
+    {
+      "id": "b438b781-c248-43d7-aff3-2add688c81e0",
+      "fileName": "knowledge-products.html",
+      "version": 1,
+      "label": "Version 1",
+      "createdAt": 1796271754654,
+      "source": "ai",
+      "prompt": "@Agentic @Apple @Aurora Veil based on our SDK for workspaces, document parsing till the knowledge building can you design UI mockups to onboard users and take them through the whole journey, make it rich in animation and sleek and modern and minimalist but modern minimalist, take inspiration awwwards, behance, dribbble websites and add shaders etc... just multi page deep mockup. make it an immersive experience. use the relevent skills and make sure it is not ai slop. Make it like this https://www.behance.net/gallery/245057705/Modern-Fintech-CRM-SaaS-Dashboard-UX-UI-Case-Study\n\nhttps://www.behance.net/gallery/258768921/Gridkeeper-Energy-SaaS-Dashboard\n\nhttps://www.behance.net/gallery/245890113/Notis-Smart-AI-Workspace-UX-UI-Design\n\nhttps://www.behance.net/gallery/258198927/Makefolk-Design-Workspace-UXUI-Branding\n\nhttps://www.behance.net/gallery/240866253/Orriso-AI-Workspace-UX-UI-Dashboard-Design\n\n\nThis is a complete revamp with a rich visual language and glass and fluid design\n\nSee, it should be like a GCP project. So a user can create a workspace, and multiple users can be part of that workspace. In that workspace, each user will get, like, their own, like, master folders to upload their documents. They would have connectors to GCS, to SharePoint, to etc., etc., etc. And then they can bring in their data from there, and then you have, like a pipeline to parse documents, chunk documents with all sort of permutations and combinations and configurations they can add. And once parsing, chunking is done, then you basically do the vector representation and embedding, and maybe you can publish it as a product then, or if you want to add knowledge graph extraction. So there also you have multiple ways of extraction, and it's all human-in-the-loop pipeline. And think of it as, like, an enterprise application, and then you have evaluation, custom evaluation rules, all of that. It should be very intuitive and very immersive for the user to experience this.",
+      "size": 1957,
+      "mime": "text/html; charset=utf-8",
+      "kind": "html",
+      "contentPath": "0001-b438b781-c248-43d7-aff3-2add688c81e0.html",
+      "promptSource": "message",
+      "contentDigest": "c7edc074e337da644592b9620e3fc628db2b1caa486163fdd723fda1d308ad44"
+    },
+    {
+      "id": "147e8934-fa7c-402a-b425-f8140f0013e1",
+      "fileName": "knowledge-products.html",
+      "version": 2,
+      "label": "Version 2",
+      "createdAt": 1796272873636,
+      "source": "ai",
+      "prompt": "look at these designs and inspire and have something like this",
+      "size": 13101,
+      "mime": "text/html; charset=utf-8",
+      "kind": "html",
+      "contentPath": "0002-147e8934-fa7c-402a-b425-f8140f0013e1.html",
+      "promptSource": "message",
+      "contentDigest": "06dc33e031f5de7f0c0fcb5736f5d1c2887040539271bc52eb802979a77f9ae1"
+    },
+    {
+      "id": "372c4e70-8da0-4a3e-8e25-2ac2946ad247",
+      "fileName": "knowledge-products.html",
+      "version": 3,
+      "label": "Version 3",
+      "createdAt": 1796278660816,
+      "source": "ai",
+      "prompt": "can you add workflows for users to bring in their data via connectors in sources and then think of the workspace like linux file system a home directory for every user in a workspace and access controls for each of the home directories and then there are shared super directories this is a platform",
+      "size": 13410,
+      "mime": "text/html; charset=utf-8",
+      "kind": "html",
+      "contentPath": "0003-372c4e70-8da0-4a3e-8e25-2ac2946ad247.html",
+      "contentDigest": "664818d42f0a5af9e595aa81d7f3c086db82c36cbb220a8895eb139d19024b9f",
+      "promptSource": "message"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "fileName": "knowledge-graph.html",
+  "currentVersionId": "652744f4-a04c-4217-a198-847019f2597a",
+  "entries": [
+    {
+      "id": "81de93e2-a183-408f-bff6-47be1b6ecde6",
+      "fileName": "knowledge-graph.html",
+      "version": 1,
+      "label": "Version 1",
+      "createdAt": 1796271754652,
+      "source": "ai",
+      "prompt": "@Agentic @Apple @Aurora Veil based on our SDK for workspaces, document parsing till the knowledge building can you design UI mockups to onboard users and take them through the whole journey, make it rich in animation and sleek and modern and minimalist but modern minimalist, take inspiration awwwards, behance, dribbble websites and add shaders etc... just multi page deep mockup. make it an immersive experience. use the relevent skills and make sure it is not ai slop. Make it like this https://www.behance.net/gallery/245057705/Modern-Fintech-CRM-SaaS-Dashboard-UX-UI-Case-Study\n\nhttps://www.behance.net/gallery/258768921/Gridkeeper-Energy-SaaS-Dashboard\n\nhttps://www.behance.net/gallery/245890113/Notis-Smart-AI-Workspace-UX-UI-Design\n\nhttps://www.behance.net/gallery/258198927/Makefolk-Design-Workspace-UXUI-Branding\n\nhttps://www.behance.net/gallery/240866253/Orriso-AI-Workspace-UX-UI-Dashboard-Design\n\n\nThis is a complete revamp with a rich visual language and glass and fluid design\n\nSee, it should be like a GCP project. So a user can create a workspace, and multiple users can be part of that workspace. In that workspace, each user will get, like, their own, like, master folders to upload their documents. They would have connectors to GCS, to SharePoint, to etc., etc., etc. And then they can bring in their data from there, and then you have, like a pipeline to parse documents, chunk documents with all sort of permutations and combinations and configurations they can add. And once parsing, chunking is done, then you basically do the vector representation and embedding, and maybe you can publish it as a product then, or if you want to add knowledge graph extraction. So there also you have multiple ways of extraction, and it's all human-in-the-loop pipeline. And think of it as, like, an enterprise application, and then you have evaluation, custom evaluation rules, all of that. It should be very intuitive and very immersive for the user to experience this.",
+      "size": 1951,
+      "mime": "text/html; charset=utf-8",
+      "kind": "html",
+      "contentPath": "0001-81de93e2-a183-408f-bff6-47be1b6ecde6.html",
+      "promptSource": "message",
+      "contentDigest": "23f0d76f625a3191db500ebea2df874f099d7bbac10bd0a9fa37cf5acdc5268c"
+    },
+    {
+      "id": "0fe55028-8a4b-498c-9f5b-a64313b25a00",
+      "fileName": "knowledge-graph.html",
+      "version": 2,
+      "label": "Version 2",
+      "createdAt": 1796272873635,
+      "source": "ai",
+      "prompt": "look at these designs and inspire and have something like this",
+      "size": 13095,
+      "mime": "text/html; charset=utf-8",
+      "kind": "html",
+      "contentPath": "0002-0fe55028-8a4b-498c-9f5b-a64313b25a00.html",
+      "promptSource": "message",
+      "contentDigest": "20f9271fe4c4857721a4630f3586f7a06a43dc165dddf7c482c4d91bdea6c9dd"
+    },
+    {
+      "id": "652744f4-a04c-4217-a198-847019f2597a",
+      "fileName": "knowledge-graph.html",
+      "version": 3,
+      "label": "Version 3",
+      "createdAt": 1796278660817,
+      "source": "ai",
+      "prompt": "can you add workflows for users to bring in their data via connectors in sources and then think of the workspace like linux file system a home directory for every user in a workspace and access controls for each of the home directories and then there are shared super directories this is a platform",
+      "size": 13404,
+      "mime": "text/html; charset=utf-8",
+      "kind": "html",
+      "contentPath": "0003-652744f4-a04c-4217-a198-847019f2597a.html",
+      "contentDigest": "dac62e2f5e342a545b19c136baf3b3b980b31030fa4ebe9adcee29a2f5a97e4d",
+      "promptSource": "message"
+    }
+  ]
+}
